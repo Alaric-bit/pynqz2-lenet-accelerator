@@ -65,6 +65,6 @@ XSim 2022.2 `xelab` crashes (EXCEPTION_ACCESS_VIOLATION) when the same submodule
 
 Verified: simulation, post-route timing/utilization, on-board end-to-end inference (8 images). Not done: on-screen live demo, camera input, trainable version. An earlier 0-DSP conv+pool demo version (14/14 board checks) lives in a separate companion repository (to be published).
 
-License: to be added by the author before public release.
+License: MIT (see `LICENSE`).
 
 Contact: Yun Zhihai, YunZhihai2004@outlook.com

@@ -1,0 +1,22 @@
+# Vivado / XSim build artifacts
+*.jou
+*.log
+*.pb
+*.str
+xsim.dir/
+xvlog.log
+xelab.log
+*.runs/
+*.gen/
+*.hw/
+*.cache/
+*.sim/
+*.ip_user_files/
+*.srcs/
+*.xpr
+.Xil/
+# OS / editor
+Thumbs.db
+Desktop.ini
+*.swp
+*~
